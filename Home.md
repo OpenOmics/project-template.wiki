@@ -26,7 +26,7 @@ Github now authenticates using personal access tokens (PAT) instead of passwords
 
 > ![image](https://github.com/user-attachments/assets/196930a6-54af-458a-8c6d-e90dd12b7b1b)
 
-6. Click on `Generate token`, this will redirect you to a page with your PAT. Copy the PAT and store it in a secure place. Once you leave/exit/close this page, you will not be able to see the PAT again. If you lose it, you will need to create a new one. As so, you will want to save the github PAT to a safe location that no one else can access. 
+6. Click on `Generate token`, this will redirect you to a page with your PAT. Copy the PAT and store it in a secure place. Once you leave/exit/close this page, you will not be able to see the PAT again. If you lose it, you will need to create a new one. As so, you will want to save the github PAT to a safe location that no one else can access. _**Later, when git prompts you for a password, you will provide this long string of random numbers and letter.**_ It should start with the prefix: _`ghp_`_.
 
 > ![image](https://github.com/user-attachments/assets/3945c8bb-65b4-4be1-a4ab-fdab8b40a51a)
 
