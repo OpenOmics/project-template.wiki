@@ -19,7 +19,7 @@ Github now authenticates using personal access tokens (PAT) instead of passwords
 3. Click on [Personal access tokens (PAT)](https://github.com/settings/tokens) and `Tokens (classic)`.
 4. Click on `Generate new token` and `Generate new token (classic)`.
 5. Enter a name for your token under the **Note** field, set the **Expiration** as a **Custom** date a year from now, and click on `repo` as **Select scopes**.
-6. Click on `Generate token`, this will redirect you to a page with your PAT. Copy the PAT and store it in a secure place. Once you leave/exit/close this page, you will not be able to see the PAT again. If you lose it, you will need to create a new one.
+6. Click on `Generate token`, this will redirect you to a page with your PAT. Copy the PAT and store it in a secure place. Once you leave/exit/close this page, you will not be able to see the PAT again. If you lose it, you will need to create a new one. As so, you will want to save the github PAT to a safe location that no one else can access. 
 
 ### Steps for installing Git
 
