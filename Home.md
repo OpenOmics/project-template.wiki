@@ -12,7 +12,9 @@ Once you have created or logged into your existing github account on [Github](ht
 
 > _**Please note:**_ You should store your PAT in a secure place as you will not be able to see it again. If you lose it, you will need to create a new one. You will only need to do this once a year.
 
-Github now authenticates using personal access tokens (PAT) instead of passwords. You will need to create a PAT with `repo` scope to authenticate and push anything to Github. To pull or clone a private repository, you will need to use the PAT as a password. When git asks for a _username_, you will use your Github username and for the _password_, use the PAT. **Never share your PAT with anyone else. Treat it like a password.** It is worth noting that you should only need to do this once a year, if you follow the instructions below.
+Github now authenticates using personal access tokens (PAT) instead of passwords. You will need to create a PAT with `repo` scope to authenticate and push anything to Github. To pull or clone a private repository, you will need to use the PAT as a password. When git asks for a _username_, you will use your Github username and for the _password_, use the PAT. **Never share your PAT with anyone else. Treat it like a password.** 
+
+It is worth noting that you should only need to do this once a year, if you follow the instructions below. You can use this personal access token across all your different Github repositories/projects.
 
 1. Go to your [Github account settings](https://github.com/settings/profile).
 2. Click on [Developer settings](https://github.com/settings/apps) (at the bottom left of the side bar).
