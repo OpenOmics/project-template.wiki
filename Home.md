@@ -21,6 +21,7 @@ Github now authenticates using personal access tokens (PAT) instead of passwords
 
 > ![image](https://github.com/user-attachments/assets/4b3bcbbc-b4b6-41f3-bab9-6218f49106d4)
 
+
 5. Enter a name for your token under the **Note** field, set the **Expiration** as a **Custom** date a year from now, and click on `repo` as **Select scopes**.
 
 > ![image](https://github.com/user-attachments/assets/196930a6-54af-458a-8c6d-e90dd12b7b1b)
