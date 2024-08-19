@@ -18,8 +18,16 @@ Github now authenticates using personal access tokens (PAT) instead of passwords
 2. Click on [Developer settings](https://github.com/settings/apps) (at the bottom left of the side bar).
 3. Click on [Personal access tokens (PAT)](https://github.com/settings/tokens) and `Tokens (classic)`.
 4. Click on `Generate new token` and `Generate new token (classic)`.
+
+> ![image](https://github.com/user-attachments/assets/4b3bcbbc-b4b6-41f3-bab9-6218f49106d4)
+
 5. Enter a name for your token under the **Note** field, set the **Expiration** as a **Custom** date a year from now, and click on `repo` as **Select scopes**.
+
+> ![image](https://github.com/user-attachments/assets/196930a6-54af-458a-8c6d-e90dd12b7b1b)
+
 6. Click on `Generate token`, this will redirect you to a page with your PAT. Copy the PAT and store it in a secure place. Once you leave/exit/close this page, you will not be able to see the PAT again. If you lose it, you will need to create a new one. As so, you will want to save the github PAT to a safe location that no one else can access. 
+
+> ![image](https://github.com/user-attachments/assets/3945c8bb-65b4-4be1-a4ab-fdab8b40a51a)
 
 ### Steps for installing Git
 
@@ -43,10 +51,16 @@ Git is a version control system that allows you to track changes in your codebas
 You can create a new project with this template with the following steps:
 
 1. Click on the `Use this template` button on the [top right of the repository](https://github.com/OpenOmics/project-template), or [visit this link to create a new repository](https://github.com/organizations/OpenOmics/repositories/new).
+
+> ![image](https://github.com/user-attachments/assets/9a2fc7bc-e336-4a7d-bbc5-e2fe241b8f27)
+
 2. Select `OpenOmics/project-template` from the drop down in **Repository template**.
-3. Enter a name for your repository in the **Repository name** field, please ensure the repository name is matches the project name in AMP, for example: `NCBR-123`, `NIAMS-123`, `NHLBI-123`, `NIDDK-123`, etc.
+3. Enter a name for your repository in the **Repository name** field, please ensure the repository name is matches the project name in AMP, for example: `NCBR-123`, `NIAMS-123`, `NHLBI-123`, `NIDDK-123`. Please make sure the **Owner** is set to OpenOmics.
 4. Enter a description for your repository in the **Description** field, just a small sentence or a few words will work.
 5. Select `Private` for the repository visibility. This will ensure only our group can see the repository. Before making anything public, please ensure you have permission from the PI or wait until the project is published.
+
+> ![image](https://github.com/user-attachments/assets/5b8a3376-1e09-440c-aa43-ca7fc8446d75)
+
 6. Click on `Create repository` button.
 
 ## 2. Cloning the repository
