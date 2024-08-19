@@ -138,6 +138,22 @@ cp /path/to/your/script/* scripts/
 # files you want to commit. This will add all 
 # files in the scripts/ directory to the staging.
 git add scripts/
+# Alternatively, we may not want to add everything
+# in a folder/directory, we can add and stage a 
+# single file via the follow command
+git add script/deseq2_deg.R 
+git add script/limma_deg.R 
+
+# By default, any data copied to the data directory
+# of this template will be ignored, we can override 
+# this behavior, let's say we want to add a sample
+# sheet containing sample to group information.
+# This is a good example of data to include for 
+# a project. Remember, we do NOT want to push any
+# large files to github (such as FastQs, BAMs, etc.)
+cp /path/to/sample/sheet/metadata.tsv data/
+git add -f data/metadata.tsv
+
 # Let's see what files are staged for commit
 git status
 # If we are happy with the files staged for commit,
